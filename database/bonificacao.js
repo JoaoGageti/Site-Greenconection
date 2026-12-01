@@ -41,6 +41,13 @@ let contribuicao = Number(localStorage.getItem("contribuicao"));
 
 noticias = n1 + n2 + n3 + n4 + n5 + n6;
 
+if(localStorage.getItem("tarefa4")==="criada"){
+    missao4.dataset.progresso = 100;
+    progressoM4.value = 100;
+    txtprogressoM4.textContent = "100%"
+    missao4.dataset.status = "completa";
+}
+
 if (noticias === 1){
     missao1.dataset.progresso = 50;
     progressoM1.value = 50;
@@ -190,6 +197,8 @@ if (localStorage.getItem("missao5") === "concluida") {
     xp += Number(missao5.dataset.xp);
     missoes++;
 }
+
+
 
 saldototal.textContent = `${saldo},00`;
 missoestotais();

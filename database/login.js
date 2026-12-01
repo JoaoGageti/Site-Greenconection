@@ -74,6 +74,7 @@ loginbtn.addEventListener("click", () =>{
     senhavalidar = false;
     loginbtn.disabled = true;
     logout();
+    localStorage.setItem("tarefa4","criada");
 })
 
 function logout(){
