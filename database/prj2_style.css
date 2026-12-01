@@ -6,10 +6,16 @@
 }
 /* VARIÁVEIS */
 :root {
-    --cor-fundo: #f4f7f5;
-    --cor-botao: #2D6A4F;
-    --cor-topopj:#2D6A4F;
+   --cor-fundo: #f4f7f5;
+    --cor-principal: #2D6A4F;
+    --fundo-concluido: #ECFDF5;
+    --texto-andamento: #B45309;
+    --borda-andamento: #FDE68A;
+    --cor-andamento: #FFFBEB;
+    --cor-categoria: #1E5038;
+    --cor-textocard: #5A7A6A;
 }
+
 /* TIPOGRAFIA GLOBAL */
 html, body {
     font-family: 'Roboto', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
@@ -21,6 +27,7 @@ html, body {
     display: flex;
     flex-direction: column;
 }
+
 .tp{
       display: flex;
   align-items: center; 
@@ -29,19 +36,33 @@ html, body {
   padding: 22px;       
 
 }
+
 .voltar{
-    color: var(--cor-botao);
+    color: var(--cor-principal);
     font-weight: bold;
     text-decoration: none;
 }
-.let{
-    color: rgba(36, 86, 59, 0.7);
-    font-size: 18px;
+.voltar:hover{
+  filter: brightness(1.5);
 }
+
+.barra{
+    margin-right: 5px;
+}
+
+.let{
+    color: var(--cor-textocard);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
 .categoria{
-    color: var(--cor-topopj);
-    font-size: 18px;
-    margin-left:10px ;
+    color: var(--cor-categoria);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-top: 5px;
 }
 
 .topo{
@@ -67,28 +88,27 @@ html, body {
 }
 
 img {
-    max-width: 90%; /* A imagem nunca será maior que o espaço disponível */
-    height: auto;    /* Mantém a proporção original, evitando distorções */
+    max-width: 90%; 
+    height: auto;    
     border-radius: 12px;
 }
 
 .status
 {
-  background-color: lightgoldenrodyellow;
+  background-color: var(--cor-andamento);
   border-radius: 20px;
-  border: 2px solid #f6ba38; 
-  padding: 3px;
-  color: rgb(248, 102, 5);
+  border: 2px solid var(--borda-andamento); 
+  padding: 5px 9px;
+  color: var(--texto-andamento);
+  font-weight: 600;
 }
 
 .numeros{
    display: grid;
-  /* Força a criação de exatamente 2 colunas de tamanhos iguais */
   grid-template-columns: repeat(2, 1fr);
-  /* Espaçamento de 20px entre os cards */
   gap: 20px; 
   padding: 20px;
-  max-width: 800px; /* Opcional: limita a largura máxima do bloco de cards */
+  max-width: 800px; 
   margin: 0 auto; 
 }
 
@@ -99,7 +119,6 @@ background-color: #ffffff;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  /* Remove o "width: 300px" fixo do exemplo anterior para o grid controlar a largura */
   width: 100%; 
   padding: 20px;
   text-align: center;
@@ -125,14 +144,12 @@ background-color: #ffffff;
 @media screen and (min-width: 768px){
     
 img {
-   width: 78%;       /* Força a imagem a ocupar 100% da largura */
-  height: 500px;     /* Defina a altura que você desejar */
+   width: 78%;       
+  height: 500px;    
   object-fit: cover;
 }
 
 .text{
-    font-family: 'fraunces', georgia, serif;
-    font-size: 30px;
     margin-left: 11%;
 }
 
@@ -143,12 +160,10 @@ img {
 
 .numeros{
    display: grid;
-  /* Força a criação de exatamente 2 colunas de tamanhos iguais */
   grid-template-columns: repeat(4, 1fr);
-  /* Espaçamento de 20px entre os cards */
   gap: 20px; 
   padding: 20px;
-  max-width: 1170px; /* Opcional: limita a largura máxima do bloco de cards */
+  max-width: 1170px;
   margin: 0 auto; 
 }
 
@@ -159,7 +174,7 @@ img {
 
 .texto
 {
- max-width: 900px;    /* 1. Impede que o texto ocupe a tela inteira em monitores grandes */
+ max-width: 900px;    
 }
 
 }
