@@ -54,7 +54,7 @@ function adicionarerrocartao() { // cria elemento caso houver erro
 
 function validarcartao(){
     
-    if (nomecartao.value!==""){
+    if (nomecartao.checkValidity()){
             nomec=true;
             nomecli?.remove();
         }
@@ -65,7 +65,7 @@ function validarcartao(){
             nomecli=adicionarerrocartao();
         }
         
-    if (numerocartao.value!==""){
+    if (numerocartao.checkValidity()){
             numeroc=true;
             numerocli?.remove();
         }
@@ -76,7 +76,7 @@ function validarcartao(){
             numerocli=adicionarerrocartao();
         }
 
-    if (validadecartao.value!==""){
+    if (validadecartao.checkValidity()){
             validadec=true;
             validadecli?.remove();
 
@@ -88,7 +88,7 @@ function validarcartao(){
             validadecli=adicionarerrocartao();
         }
 
-    if (cvvcartao.value!==""){
+   if (cvvcartao.value !== ""){
             cvv=true;
             cvvli?.remove();
         }
@@ -121,7 +121,7 @@ function adicionarerroboleto() { // cria elemento caso houver erro
 function validarboleto(){
 
 
-    if (nomeboleto.value!==""){
+    if (nomeboleto.checkValidity()){
         nomeb=true;
         nomebli?.remove();
     }
@@ -132,7 +132,7 @@ function validarboleto(){
         nomebli=adicionarerroboleto();
     }
 
-    if (CPFboleto.value!==""){
+    if (CPFboleto.checkValidity()){
         CPFb=true;
         cpfbli?.remove();
     }
@@ -143,7 +143,7 @@ function validarboleto(){
         cpfbli=adicionarerroboleto();
     }
 
-    if (emailboleto.value!==""){
+    if (emailboleto.checkValidity()){
         emailb=true;
         emailbli?.remove();
     }

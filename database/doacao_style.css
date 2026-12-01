@@ -119,15 +119,8 @@ html, body {
   margin: 20px auto;
   box-sizing: border-box;
 }
-.card-abas {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px; /* Mais espaço entre os botões */
-  position: relative;
-}
-.card-abas .card {
-  display: contents;
-}
+
+
 .let1 {
   grid-row: 1;
   display: flex;
@@ -146,10 +139,7 @@ html, body {
 .let1:hover {
   background-color: #e5e7eb;
 }
-.card-abas .card[open] .let1 {
-  background-color: var(--cor-topopj); 
-  color: var(--cor-fundo)
-}
+
 .missao-rodape {
   grid-column: 1 / -1;
   grid-row: 2;
@@ -168,9 +158,6 @@ html, body {
   flex: 1; 
 }
 
-.card-abas .card:not([open]) .missao-rodape {
-  display: none;
-}
 .text1 {
   font-size: 1rem;
   color: #374151;
@@ -212,6 +199,64 @@ html, body {
 }
 .btn-coletar:hover {
   background-color: var(--cor-topopj);
+}
+.metodos-pagamento {
+    position: relative;
+    display: block;
+    padding-top: 65px;
+    width: 100%;
+}
+
+.metodos-pagamento > .card {
+    position: static;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.metodos-pagamento > .card > summary {
+    position: absolute;
+    top: 0;
+    width: calc((100% - 24px) / 3);
+    box-sizing: border-box;
+    text-align: center;
+    margin: 0;
+}
+
+/* Botão Pix */
+.metodos-pagamento > .card:nth-of-type(1) > summary {
+    left: 0;
+}
+
+/* Botão Cartão */
+.metodos-pagamento > .card:nth-of-type(2) > summary {
+    left: calc((100% + 12px) / 3);
+}
+
+/* Botão Boleto */
+.metodos-pagamento > .card:nth-of-type(3) > summary {
+    right: 0;
+}
+
+/* Centralização do conteúdo */
+.metodos-pagamento .missao-rodape {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto 0;
+    box-sizing: border-box;
+}
+
+/* Centralização do QR Code */
+.metodos-pagamento img {
+    display: block;
+    margin: 0 auto;
+}
+.metodos-pagamento .card[open] .let1 {
+  background-color: var(--cor-topopj); 
+  color: var(--cor-fundo)
+}
+.metodos-pagamento .card:not([open]) .missao-rodape {
+  display: none;
 }
 @media screen and (min-width: 990px){
     .saldo
