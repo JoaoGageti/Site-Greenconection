@@ -18,9 +18,9 @@ Como uma forma de incentivo, o aplicativo possuirá um mecanismo de bonificaçã
 Link para o protótipo no Figma: [(https://www.figma.com/make/cpMCs9otk76cYL6v4fx42B/Modern-Minimalist-Landing-Page?fullscreen=1&t=9XdB1iRY6F5VgkQw-1&code-node-id=0-9)]
 ## Integrantes
 - João Vitor - HTML
-- Guilherme Canneva - CSS
+- Guilherme Canneva - HTML
 - Caio Makoto - CSS
-- João Gageti - JavaScript
+- João Gageti - CSS
 - Gabriel Ciglioni - JavaScript
 ## Status do Projeto
 Em desenvolvimento
