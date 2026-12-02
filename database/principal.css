@@ -8,19 +8,21 @@
 /* VARIÁVEIS */
 :root {
     --cor-card: #ffff;
-    --cor-fundo: #f4f7f5;
-    --cor-fundo2: #ebebeb;
-    --cor-borda: #e3e6ee;
-    --cor-botao: #2D6A4F;
-    --cor-topopj:#2D6A4F;
-    --cor-escuro: #000;
-    --cor-vclaro: #6caf70;
+    --cor-fundo: #F7F8FA;
+    --cor-fundo2: #EDF5F1;
+    --cor-borda: #0D3C231A;
+    --cor-principal: #2D6A4F;
+    --cor-texto: #0D1F14;
+    --cor-textocard: #5A7A6A;
+    --cor-subtitulo: #2D6A4F99;
+    --cor-hover: #1E5038;
+    --cor-contorno:#FFFFFF26;
 }
 
 /* TIPOGRAFIA GLOBAL */
 html, body {
     font-family: 'Roboto', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
-    color: var(--cor-escuro);
+    color: var(--cor-texto);
     background: var(--cor-fundo);
     line-height: 1.5;
     font-size: 1rem;
@@ -47,6 +49,7 @@ html, body {
   position: fixed;
   top: 0;
   left: 0;
+  z-index: 1000; 
   width: 100%;
   background: var(--cor-card);
   display: flex;         
@@ -68,13 +71,14 @@ html, body {
 
 .logo{
   font-size: 1.8rem;
+  font-family: 'fraunces', georgia, serif;
 }
 
 .conta{
-  padding: 10px;
+  padding: 12px;
   border-radius: 15px;
   border: none;
-  background-color: var(--cor-botao);  
+  background-color: var(--cor-principal);  
   font-family: 'fraunces', georgia, serif;
   cursor: pointer;
   font-style: bold;
@@ -84,66 +88,94 @@ html, body {
   color: var(--cor-card);
 }
 
- a{
+a{
   text-decoration: none;
 }
 
 .config{
   background: none;
+  padding:5px;
   border: none;
   font-size: 1.2rem;
 }
 
+.config:hover {
+  background: var(--cor-borda);
+  padding-top: 3px;
+  border-radius:10px;
+}
 
-
-.subname{
-  color: rgba(11, 121, 20, 0.6); 
+.ptitulo{
+  color: var(--cor-hover);
+  font-weight: 600;
+  letter-spacing: 2px;
 
 }
 
-/* SEÇÃO DE projetos */
+.subname{
+  color: var(--cor-subtitulo); 
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+
 .pjc 
 {
   font-family: 'fraunces', georgia, serif;
 }
 
-.alinha{
+.alinha, .alinha2{
   display: flex;
   gap: 20px;
   flex-direction: column;
   text-align: left;
   width: 100%;
-  max-width: 600px;
+  max-width: 650px;
   margin: 0 auto;
-
 }
 
 .realizacoes {
   grid-area: proj;
-  display: flex;  /* Geralmente usado para colocar os cards lado a lado ou em grade */
+  display: flex; 
   flex-direction: column;
   background: var(--cor-fundo); 
   padding: 90px 20px 40px 20px;
   gap: 20px;
 }
 
-.cards{
+.cards, .notice{
   gap: 15px;
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 100%;
-  
-  
 }
 
 /* 1 card*/
-.card {
+.card, .cardn {
   width: 100%;
-  max-width: 650px; /* Ajuste conforme o tamanho desejado */
+  max-width: 650px; 
   border-radius: 30px;
   background-color: var(--cor-card);
-  
+  border: 1px solid var(--cor-borda);
+  transition: transform 0.25s ease;
+}
+
+.card a, .cardn a{
+  color: inherit;
+}
+
+.texto{
+  color:var(--cor-textocard);
+}
+
+.card:hover, .cardn:hover{
+  transform: scale(1.01);
+  box-shadow: 0 6px 28px rgba(13, 43, 94, 0.11);
+}
+
+.card:hover .titulo-card,.card:hover .titulo-card {
+  color: var(--cor-principal);
 }
 
 .container img {
@@ -180,12 +212,14 @@ html, body {
   font-size: 14px;
   color: #666;
 }
+
 .st-concluido {
-  color: green;
+  color: #059669;
   font-weight: bold;
 }
+
 .st-andamento {
-  color: #FFA500; /* Cor laranja para "Em andamento" */
+  color: #D97706; 
   font-weight: bold;
 }
 
@@ -199,7 +233,7 @@ html, body {
 .tag{
   display: inline;
   padding: 5px;
-  background: var(--cor-botao);
+  background: var(--cor-principal);
   color: var(--cor-card);
   border-radius: 8px;
 }
@@ -207,7 +241,7 @@ html, body {
 .ano{
   display: inline;
   padding: 5px;
-  background: var(--cor-botao);
+  background: var(--cor-principal);
   color: var(--cor-card);
   border-radius: 8px;
 }
@@ -223,23 +257,31 @@ html, body {
 
 }
 
+.contorno{
+  border-radius: 70%;
+  margin-bottom: 10px;
+  border: 12px solid var(--cor-principal);
+  box-shadow: 0 12px 36px rgba(13, 43, 94, 0.3);
+  transition: transform 0.25s ease;
+}
+
 .bonificacao {
-  max-width: 250px;           /* Largura do botão */
-  height: 250px;          /* Altura igual à largura para formar um quadrado */
-  border-radius: 70%;    /* Arredonda as bordas em 50% para virar um círculo */
-  background-color: var(--cor-botao); /* Cor de fundo */
-  border: none;          /* Remove a borda padrão do navegador */
-  display: flex;         /* Centraliza o conteúdo (opcional) */
+  max-width: 250px;           
+  height: 250px;          
+  border-radius: 70%;   
+  background-color: var(--cor-principal);          
+  display: flex;        
   align-items: center;
   justify-content: center;
-  cursor: pointer;       /* Muda o cursor para mãozinha */
+  cursor: pointer;      
   font-family: 'fraunces', georgia, serif;
   font-size: 20px;
-  margin-bottom: 10px;
-  border: 10px solid var(--cor-botao);  /* Espessura da borda externa */
-  box-shadow: inset 0 0 0 1px var(--cor-card);
+  border: 1px solid var(--cor-contorno);  
+}
 
-
+.contorno:hover{
+  transform: scale(1.025);
+  box-shadow: 0 16px 48px rgba(13, 43, 94, 0.38);
 }
 
 .bonificacao a{
@@ -248,7 +290,7 @@ html, body {
 
 .seta {
   font-size: 30px;
-  color: var(--cor-topopj);
+  color: var(--cor-principal);
   margin-bottom: 10px;
   
 }
@@ -266,12 +308,17 @@ html, body {
   height: 50px;          
   border-radius: 30px;
   border: none;
-  background-color: var(--cor-botao);  
+  background-color: var(--cor-principal);  
   font-family: 'fraunces', georgia, serif;
   font-size: 20px;
-  cursor: pointer;       /* Muda o cursor para mãozinha */
+  cursor: pointer;       
 
 }
+
+.botao:hover {
+    background: var(--cor-hover);
+}
+
 
 .apoiar a{
   color: var(--cor-card);    
@@ -293,7 +340,7 @@ html, body {
   padding: 14px 50px;
   border-radius: 15px;
   border: none;
-  background-color: var(--cor-botao);  
+  background-color: var(--cor-principal);  
   font-family: 'fraunces', georgia, serif;
   cursor: pointer;
   font-style: bold;
@@ -315,9 +362,14 @@ html, body {
   height: max-content;
 }
 
+.ler{
+  color: var(--cor-principal);
+  font-weight: 700;
+  display: inline;
+}
 
-.lernt a{
-  color: var(--cor-botao);
+.ler:hover{
+  opacity: 0.7;
 }
 
 .mais-menos{
@@ -330,16 +382,36 @@ html, body {
 {
   padding: 15px;
   border-radius: 20px;
-  border: 2px solid var(--cor-borda);
+  border: 1px solid var(--cor-borda);
   background-color: var(--cor-card);  
   font-family: 'fraunces', georgia, serif;
   cursor: pointer;
   font-style: bold;
-  text-decoration: none;
-  color: var(--cor-escuro);
+  color: var(--cor-texto);
+  font-size:18px;
 
 }
 
+.crnt a{
+   color: var(--cor-texto);
+}
+
+#bttmaisnoticias:hover{
+  border: 1px solid var(--cor-principal);
+}
+
+#bttmenosnoticias{
+  margin-top: 10px;
+  color: var(--cor-subtitulo);
+  font-weight: 600;
+  font-size: 16px;
+  background: none;
+  border: none;
+}
+
+#bttmenosnoticias:hover{
+  filter: brightness(0.15);
+}
 
 @media screen and (max-width: 480px) {
   .realizacoes {
@@ -350,10 +422,13 @@ html, body {
 @media only screen and (min-width:970px)
 {
   .alinha{
-  background: none;
-  margin: 0;
+  max-width: 900px;
 
 }
+
+ .alinha2{
+  max-width: 800px;
+ }
 
   .cards{
     flex-direction: row;
@@ -365,6 +440,10 @@ html, body {
     max-width: 450px;
   }
 
+  .cardn{
+    max-width: 800px;
+  }
+
   .coluna-apoio{
   padding-top: 90px;
 }
@@ -373,10 +452,15 @@ html, body {
   padding: 14px 60px;
   font-size: 18px;
 }
+
+.pjc 
+{
+  font-size: 30px;
+}
 }
 
 
-@media only screen and (min-width:1155px){
+@media only screen and (min-width:1160px){
   .container{
   display: grid; 
   grid-template-columns: 3fr 1fr;
@@ -385,6 +469,10 @@ html, body {
   "proj    bon"
   "aula    aula"
   "not     not"
+}
+
+.alinha, .alinha2{
+  margin: 0;
 }
 
  .coluna-apoio{
@@ -396,7 +484,7 @@ html, body {
   height: 200px;  
  }
 
-.card{
+.card, .cardn{
     max-width: 100%;
   }
 
@@ -407,20 +495,9 @@ html, body {
 
   .pjc 
 {
-  font-family: 'fraunces', georgia, serif;
   font-size: 35px;
 }
-.conta{
-  padding: 10px;
-  width: 100%;
-  border-radius: 15px;
-  border: none;
-  background-color: var(--cor-botao);  
-  font-family: 'fraunces', georgia, serif;
-  font-size: 15px;
-  cursor: pointer;
-  font-style: bold;
-}
+
 .notice{
   display: grid;
   grid-template-columns: repeat(3, 1fr); 
