@@ -41,6 +41,8 @@ let contribuicao = Number(localStorage.getItem("contribuicao"));
 
 noticias = n1 + n2 + n3 + n4 + n5 + n6;
 
+
+
 if(localStorage.getItem("tarefa4")==="criada"){
     missao4.dataset.progresso = 100;
     progressoM4.value = 100;
@@ -203,3 +205,11 @@ if (localStorage.getItem("missao5") === "concluida") {
 saldototal.textContent = `${saldo},00`;
 missoestotais();
 xptotais();
+
+if(localStorage.getItem("conta")!== "criada"){
+    btnm1.disabled=true;
+    btnm2.disabled=true;
+    btnm3.disabled=true;
+    btnm4.disabled=true;
+    btnm5.disabled=true;
+}

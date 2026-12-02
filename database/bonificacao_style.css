@@ -7,8 +7,8 @@
 /* VARIÁVEIS */
 :root {
     --cor-fundo: #f4f7f5;
-    --cor-botao: #2D6A4F;
-    --cor-topopj:#2D6A4F;
+    --cor-principal: #2D6A4F;
+    
 }
 /* TIPOGRAFIA GLOBAL */
 html, body {
@@ -37,11 +37,17 @@ html, body {
   padding: 22px;       
 
 }
-.boton{
-    color: var(--cor-botao);
+
+.voltar{
+    color: var(--cor-principal);
     font-weight: bold;
     text-decoration: none;
 }
+
+.voltar:hover{
+  opacity: 0.7;
+}
+
 
 #titulo{
     font-family: 'fraunces', georgia, serif;
@@ -63,7 +69,7 @@ html, body {
   margin-top: 20px;
   width: 86%;
   height: 210px;
-  background-color: var(--cor-topopj);
+  background-color: var(--cor-principal);
    border-radius: 20px;
   color: white;
   font-size: 20px;
@@ -83,11 +89,10 @@ progress {
   appearance: none;
   width: 95%;
   height: 10px;
-  border-radius: 10px; /* Arredonda a borda externa */
+  border-radius: 10px; 
   overflow: hidden; 
 }
 
-/* Fundo da barra (parte vazia) - Chrome, Safari, Edge */
 progress::-webkit-progress-bar {
   background-color: #e0e0e0;
   border-radius: 10px;
@@ -109,9 +114,9 @@ progress::-webkit-progress-bar {
 
 .lista-missoes {
    display: flex;
-  flex-direction: column; /* Alinha os cards um embaixo do outro */
-  align-items: center;    /* Centraliza os cards horizontalmente */
-  gap: 20px;             /* Cria um espaço entre um card e outro */
+  flex-direction: column; 
+  align-items: center;    
+  gap: 20px;             
   width: 100%;  
 }
 
@@ -188,7 +193,7 @@ progress::-webkit-progress-bar {
 {
   border-radius: 20px;
   border: none;
-  background-color: var(--cor-botao);  
+  background-color: var(--cor-principal);  
   color: #fff;
   font-family: 'fraunces', georgia, serif;
   font-size: 15px;
@@ -249,7 +254,7 @@ progress::-webkit-progress-bar {
 
 .card {
     display: flex;
-  flex-direction: column; /* Organiza os itens em coluna */
+  flex-direction: column; 
   height: 150px;   
   padding-left: 55px;
 }

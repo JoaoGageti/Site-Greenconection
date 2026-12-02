@@ -7,8 +7,7 @@
 /* VARIÁVEIS */
 :root {
     --cor-fundo: #f4f7f5;
-    --cor-botao: #2D6A4F;
-    --cor-topopj:#2D6A4F;
+    --cor-principal: #2D6A4F;
 }
 /* TIPOGRAFIA GLOBAL */
 html, body {
@@ -30,11 +29,17 @@ html, body {
   padding:22px;       
 
 }
-.boton{
-    color: var(--cor-botao);
+
+.voltar{
+    color: var(--cor-principal);
     font-weight: bold;
     text-decoration: none;
 }
+
+.voltar:hover{
+  opacity: 0.7;
+}
+
 .let{
     font-family: 'fraunces', georgia, serif;
     font-size: 20px;
@@ -82,12 +87,12 @@ html, body {
 }
 .valores label:hover {
   background-color: var(--cor-fundo);
-  border-color: var(--cor-topopj);
+  border-color: var(--cor-principal);
 }
 .valores input[type="radio"]:checked + label {
-  background-color: var(--cor-topopj);
+  background-color: var(--cor-principal);
   color: white;
-  border-color: var(--cor-topopj);
+  border-color: var(--cor-principal);
 }
 .campo1
 {
@@ -180,7 +185,7 @@ html, body {
 }
 .campo:focus {
   outline: none;
-  border-color: var(--cor-topopj);
+  border-color: var(--cor-principal);
   background-color: #ffffff;
   box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
 }
@@ -198,7 +203,7 @@ html, body {
   transition: background 0.2s;
 }
 .btn-coletar:hover {
-  background-color: var(--cor-topopj);
+  background-color: var(--cor-principal);
 }
 .metodos-pagamento {
     position: relative;
@@ -252,7 +257,7 @@ html, body {
     margin: 0 auto;
 }
 .metodos-pagamento .card[open] .let1 {
-  background-color: var(--cor-topopj); 
+  background-color: var(--cor-principal); 
   color: var(--cor-fundo)
 }
 .metodos-pagamento .card:not([open]) .missao-rodape {

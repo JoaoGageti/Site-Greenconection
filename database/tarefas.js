@@ -19,7 +19,7 @@ const sim6 = document.getElementById("sim6");
 
 const conttarefas = document.getElementById("conttarefas");
 const contaulas = document.getElementById("contaulas");
-let tarefa = Number(localStorage.getItem("tarefa")) || 2;
+let tarefa = Number(localStorage.getItem("tarefa")) || 0;
 
 const btntarefa1 = document.getElementById("btntarefa1");
 const btntarefa2 = document.getElementById("btntarefa2");
@@ -31,6 +31,7 @@ const btntarefa6 = document.getElementById("btntarefa6");
 const tarefasconcluidas = document.getElementById("tarefasconcluidas");
 const tarefaspendentes = document.getElementById("tarefaspendentes");
 const tarefasdisponiveis = document.getElementById("tarefasdisponiveis")
+
 
 function missoestotais(){
     localStorage.setItem("aula",aula);
@@ -208,6 +209,26 @@ if(localStorage.getItem("aula6")==="concluida"){
 xptotais();
 missoestotais();
 
+btntarefa1.addEventListener("click",() => {
+    btntarefa1.disabled=true;
+    btntarefa1.textContent="Concluida"
+    tarefa++;
+    localStorage.setItem("tarefa",tarefa);
+    localStorage.setItem("tarefa1","concluida")
+    tarefastotais()
+    
+})
+
+btntarefa2.addEventListener("click",() => {
+    btntarefa2.disabled=true;
+    btntarefa2.textContent="Concluida"
+    tarefa++;
+    localStorage.setItem("tarefa",tarefa);
+    localStorage.setItem("tarefa2","concluida")
+    tarefastotais()
+    
+})
+
 btntarefa3.addEventListener("click",() => {
     btntarefa3.disabled=true;
     btntarefa3.textContent="Concluida"
@@ -245,6 +266,14 @@ btntarefa6.addEventListener("click",() => {
     tarefastotais()
 })
 
+if(localStorage.getItem("tarefa1")==="concluida"){
+    btntarefa1.disabled=true;
+    btntarefa1.textContent="Concluida"
+}
+if(localStorage.getItem("tarefa2")==="concluida"){
+    btntarefa2.disabled=true;
+    btntarefa2.textContent="Concluida"
+}
 if(localStorage.getItem("tarefa3")==="concluida"){
     btntarefa3.disabled=true;
     btntarefa3.textContent="Concluida"
@@ -266,3 +295,42 @@ if(localStorage.getItem("tarefa6")==="concluida"){
 }
 
 tarefastotais()
+
+if(localStorage.getItem("conta")!=="criada"){
+    btnaula1.disabled=true;
+    btnaula2.disabled=true;
+    btnaula3.disabled=true;
+    btnaula4.disabled=true;
+    btnaula5.disabled=true;
+    btnaula6.disabled=true;
+    sim1.textContent="🔒";
+    sim2.textContent="🔒";
+    sim3.textContent="🔒";
+    sim4.textContent="🔒";
+    sim5.textContent="🔒";
+    sim6.textContent="🔒";
+    btnaula1.textContent="Bloqueada";
+    btnaula2.textContent="Bloqueada"
+    btnaula3.textContent="Bloqueada"
+    btnaula4.textContent="Bloqueada"
+    btnaula5.textContent="Bloqueada"
+    btnaula6.textContent="Bloqueada"
+    tarefasconcluidas.textContent="0";
+    tarefasdisponiveis.textContent="6";
+    contaulas.textContent="0/6";
+    conttarefas.textContent="0/6";
+    btntarefa1.disabled=true;
+    btntarefa2.disabled=true;
+    btntarefa3.disabled=true;
+    btntarefa4.disabled=true;
+    btntarefa5.disabled=true;
+    btntarefa6.disabled=true;
+    btntarefa1.textContent="Bloqueada";
+    btntarefa2.textContent="Bloqueada";
+    btntarefa3.textContent="Bloqueada";
+    btntarefa4.textContent="Bloqueada";
+    btntarefa5.textContent="Bloqueada";
+    btntarefa6.textContent="Bloqueada";
+    aulatotal.textContent="0/6";
+    progressogeralbarra.value=0;
+}

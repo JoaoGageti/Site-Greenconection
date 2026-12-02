@@ -7,8 +7,7 @@
 /* VARIÁVEIS */
 :root {
     --cor-fundo: #f4f7f5;
-    --cor-botao: #2D6A4F;
-    --cor-topopj:#2D6A4F;
+    --cor-principal: #2D6A4F;
 }
 /* TIPOGRAFIA GLOBAL */
 html, body {
@@ -30,11 +29,17 @@ html, body {
   padding: 22px;       
 
 }
-.boton{
-    color: var(--cor-botao);
+
+.voltar{
+    color: var(--cor-principal);
     font-weight: bold;
     text-decoration: none;
 }
+
+.voltar:hover{
+  opacity: 0.7;
+}
+
 .let{
     font-family: 'fraunces', georgia, serif;
     font-size: 20px;
@@ -53,9 +58,10 @@ html, body {
 }
 .p2{
     font-size: 12px;
-    color: green;
+    color: var(--cor-principal);
     margin-left: 15px;
 }
+
 @media screen and (min-width: 768px){
     .p1{
     font-size: 15px;
