@@ -29,10 +29,12 @@ email.addEventListener("input",() => {
     if (regex.test(email.value)){
         emailvalidar=true;
         emailcheck.textContent="\nEmail Correto!"
+        emailcheck.style.color =  "#047857";
     }
     else{
         emailvalidar=false;
         emailcheck.textContent="\nEmail Incorreto!"
+        emailcheck.style.color = "#E7000B";
     }
     liberarbtn();
 })
@@ -42,10 +44,12 @@ senha.addEventListener("input",() => {
     if (senha.value.length >= 6){
         senhavalidar=true;
         senhacheck.textContent="\nSenha Correta!"
+        senhacheck.style.color =  "#047857";
     }
     else{
         senhavalidar=false;
         senhacheck.textContent="\nSenha Incorreta!"
+        senhacheck.style.color = "#E7000B";
     }
     liberarbtn();
 })
@@ -74,7 +78,6 @@ loginbtn.addEventListener("click", () =>{
     senhavalidar = false;
     loginbtn.disabled = true;
     logout();
-    localStorage.setItem("tarefa4","criada");
 })
 
 function logout(){
@@ -93,5 +96,6 @@ logoutbtn.addEventListener("click", () => {
     localStorage.removeItem("nick");
     localStorage.removeItem("conta");
     loginresposta.textContent = "";
+    localStorage.clear();
     logout();
 })

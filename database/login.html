@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,82 +10,36 @@
     <link rel="stylesheet" href="login_style.css">
 </head>
 <body>
-
     <main class="container">
-        
-            <nav class="topo">
-            <a class='boton' href="green.html" id="btn-voltar">← Voltar </a>
-            <p>|</p>
-            <h1 class="Login"> Criar conta </h1>
-        </nav>
+        <header class="topo">
+            <a href="green.html" class="voltar">← Voltar</a>
+            <h1 class="Login"><span class="barra">|</span> Criar conta </h1>       
+        </header>
             <hr>
-            <br>
-            <section class="card">
-            <form id="formulario" action="#" method="post" novalidate>
-
-                
-                    <nav class="cardv1">
-
-                   <input class="texto_do_card"
-                        type="text"
-                        name="name"
-                        placeholder="👤 Nome completo"
-                        id="nome"
-                        required>
-                        <br>
-                        </nav>
-                        <br>
-                        <nav class="cardv2">
-
-                   <input class="texto_do_card"
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="📧 E-mail"
-                        autocomplete="email"
-                        aria-describedby="emailcheck"
-                        required
-                    >
-                    <p id="emailcheck" role="alert" aria-live="polite"></p>
-                    </nav>
-                    <br>
-
-                   
-                    <nav class="cardv3">
-                    <input class="texto_do_card"
-                        type="password"
-                        id="senha"
-                        name="senha"
-                        autocomplete="current-password"
-                        aria-describedby="senhacheck"
-                        placeholder="🔒 Senha (mín. 6 caracteres)"
-                        required
-                    >
-                    <p id="senhacheck" role="alert" aria-live="polite"></p>
-                    </nav>
-                    <br>
-
+            <section class="cards">
+            <form id="formulario" class="forms" action="#" method="post" novalidate>
+                <section class="card">
+                    <input class="texto_do_card" type="text" name="name" placeholder="👤 Nome completo" id="nome" required>
+                </section>
+                <section class="card">
+                    <input class="texto_do_card" type="email" id="email" name="email" placeholder="📧 E-mail" autocomplete="email" aria-describedby="emailcheck" required>
+                    <p id="emailcheck" class="aviso" role="alert" aria-live="polite"></p>
+                </section>
+                <section class="card">
+                    <input class="texto_do_card" type="password" id="senha" name="senha" autocomplete="current-password" aria-describedby="senhacheck" placeholder="🔒 Senha (mín. 6 caracteres)" required>
+                    <p id="senhacheck" class="aviso" role="alert" aria-live="polite"></p>
+                </section>
                     <div class="acoes">
-
                         <button class="texti" id="loginbtn" type="button" disabled>
                             Criar conta
-                        </button>
-
-                        
-
-                    </div>
-                    
-
-                
-
+                        </button>  
+                   </div>
             </form>
-
             <div id="logado" hidden>
                 <div class="acoes">
                 <button class="texti" id="logoutbtn" type="button">Sair da conta</button>
                 </div>
             </div>
-
             <p id="loginresposta"></p>
         </section>
         <script src="login.js"></script>
