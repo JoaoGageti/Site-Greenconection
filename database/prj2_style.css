@@ -42,8 +42,9 @@ html, body {
     font-weight: bold;
     text-decoration: none;
 }
+
 .voltar:hover{
-  filter: brightness(1.5);
+  opacity: 0.7;
 }
 
 .barra{
