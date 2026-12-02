@@ -11,8 +11,7 @@
     --cor-fundo: #f4f7f5;
     --cor-fundo2: #ebebeb;
     --cor-borda: #e3e6ee;
-    --cor-botao: #2D6A4F;
-    --cor-topopj:#2D6A4F;
+    --cor-principal: #2D6A4F;
     --cor-escuro: #000;
 }
 
@@ -34,20 +33,26 @@ html, body {
   padding: 22px;       
 
 }
+
 .voltar{
-    color: var(--cor-botao);
+    color: var(--cor-principal);
     font-weight: bold;
     text-decoration: none;
 }
+
+.voltar:hover{
+  opacity: 0.7;
+}
+
 .let{
     color: rgba(36, 86, 59, 0.7);
     font-size: 18px;
 }
 img {
-  width: 100%;       /* Ocupa toda a largura disponível */
-  height: 300px;     /* Defina a altura desejada para o seu container */
-  object-fit: cover; /* Mantém a proporção da imagem e preenche o espaço (pode cortar as bordas excedentes proporcionalmente) */
-  object-position: center; /* Centraliza o foco da imagem */
+  width: 100%;      
+  height: 300px;     
+  object-fit: cover; 
+  object-position: center; 
 }
 .categoria
 {
@@ -63,4 +68,15 @@ img {
 .conteudo-noticia{
     margin: 12px 20px;
 
+}
+
+.fechar{
+    text-decoration: none;
+    color: var(--cor-principal);
+    margin-left: 5px;
+    font-weight: 500;
+}
+
+.fechar:hover{
+    opacity: 0.7;
 }
