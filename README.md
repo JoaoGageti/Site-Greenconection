@@ -25,5 +25,5 @@ Link para o protótipo no Figma: [(https://www.figma.com/make/cpMCs9otk76cYL6v4f
 - João Gageti - CSS
 - Gabriel Ciglioni - JavaScript
 ## Status do Projeto
-Em desenvolvimento
-Primeira versão estimada para: 20/11/2026
+Finalizado
+Versão final lançada em: 02/12/2026
