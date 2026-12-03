@@ -14,6 +14,8 @@ Como uma forma de incentivo, o aplicativo possuirá um mecanismo de bonificaçã
 - Src: É a pasta principal do código-fonte da aplicação. Nela ficam os arquivos responsáveis pelo desenvolvimento do site e suas principais funcionalidades.
 - Tests: Contém os arquivos relacionados aos testes do projeto, utilizados para verificar o funcionamento correto das funcionalidades desenvolvidas e identificar possíveis erros.
 - README: É o arquivo principal de documentação apresentado na página inicial do repositório. Nele estão reunidas informações sobre o projeto, como sua descrição, tecnologias utilizadas, estrutura, protótipo, integrantes e status de desenvolvimento.
+## Planejamento
+Link para o JIRA: [https://trabalhodofenando.atlassian.net/jira/core/projects/PW/board?filter=&groupBy=none&atlOrigin=eyJpIjoiODMyN2U0YjU3NWYwNDYyYWEzNzc2MjU1NDdjMGJjN2MiLCJwIjoiaiJ9]
 ## Protótipo
 Link para o protótipo no Figma: [(https://www.figma.com/make/cpMCs9otk76cYL6v4fx42B/Modern-Minimalist-Landing-Page?fullscreen=1&t=9XdB1iRY6F5VgkQw-1&code-node-id=0-9)]
 ## Integrantes
